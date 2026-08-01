@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1,user-scalable=no,maximum-scale=1,width=device-width">
+        <meta name="mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <link rel="stylesheet" href="./resources/ol.css">
+        <link rel="stylesheet" href="resources/fontawesome-all.min.css">
+        <link href="resources/photon-geocoder-autocomplete.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="./resources/ol-layerswitcher.css">
+        <link rel="stylesheet" href="./resources/qgis2web.css">
+        <style>
+        html, body {
+            background-color: #ffffff;
+        }
+        .ol-control > * {
+            background-color: #f8f8f8!important;
+            color: #444444!important;
+            border-radius: 0px;
+        }
+        .ol-attribution a, .gcd-gl-input::placeholder, .search-layer-input-search::placeholder {
+            color: #444444!important;
+        }
+        .search-layer-input-search {
+            background-color: #f8f8f8!important;
+        }
+        .ol-control > *:focus, .ol-control >*:hover {
+            background-color: rgba(248, 248, 248, 0.7)!important;
+        } 
+        .ol-control {
+            background-color: rgba(255,255,255,.4) !important;
+            padding: 2px !important;
+        } 
+        </style>
+
+        <style>
+        #map {
+            width: 1653px;
+            height: 791px;
+        }
+html, body{
+    margin:0;
+    padding:0;
+    height:100%;
+}
+
+#header{
+    width:100%;
+    background:#1f4d2b;
+    color:white;
+    text-align:center;
+    padding:18px 0;
+    font-family:Arial, Helvetica, sans-serif;
+    box-shadow:0 2px 8px rgba(0,0,0,.3);
+}
+
+#header h1{
+    margin:0;
+    font-size:34px;
+    letter-spacing:2px;
+    font-weight:bold;
+}
+
+#header p{
+    margin-top:8px;
+    font-size:16px;
+    color:#f2f2f2;
+}
+
+#map{
+    width:100%;
+    height:calc(100vh - 95px);
+        </style>
+        <title>Dolina Giełczwi</title>
+    </head>
+    <body>
+
+<div id="header">
+    <h1>DOLINA GIEŁCZWI</h1>
+    <p>Mapa atrakcji turystycznych • Zabytki • Rekreacja • Produkty lokalne</p>
+</div>
+
+<div id="map">
+            <div id="popup" class="ol-popup">
+                <a href="#" id="popup-closer" class="ol-popup-closer"></a>
+                <div id="popup-content"></div>
+            </div>
+        </div>
+        <script src="resources/qgis2web_expressions.js"></script>
+        <script src="./resources/functions.js"></script>
+        <script src="./resources/ol.js"></script>
+        <script src="./resources/ol-layerswitcher.js"></script>
+        <script src="resources/photon-geocoder-autocomplete.min.js"></script>
+        <script src="layers/granicegminstowarzyszenia_1.js"></script><script src="layers/granicadolinygieczwi_2.js"></script><script src="layers/Zabytki_3.js"></script><script src="layers/Obiektyrekreacji_4.js"></script><script src="layers/Produktylokalne_5.js"></script><script src="layers/Dworcekolejowe_6.js"></script>
+        <script src="styles/granicegminstowarzyszenia_1_style.js"></script><script src="styles/granicadolinygieczwi_2_style.js"></script><script src="styles/Zabytki_3_style.js"></script><script src="styles/Obiektyrekreacji_4_style.js"></script><script src="styles/Produktylokalne_5_style.js"></script><script src="styles/Dworcekolejowe_6_style.js"></script>
+        <script src="./layers/layers.js" type="text/javascript"></script> 
+        <script src="./resources/Autolinker.min.js"></script>
+        <script src="./resources/qgis2web.js"></script>
+    </body>
+</html>
